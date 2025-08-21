@@ -21,7 +21,7 @@ let isRandom = false;
 let updateTime;
 
 const music_list = [{
-        image: './images/images (3).jpg',
+        image: './images/justin bieber.jpg',
         name: 'Intentions',
         artist: 'Justin Bieber',
         music: './song/Justin-Bieber-Intentions-(Ft-Quavo)-320.mp3'
