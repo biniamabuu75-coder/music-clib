@@ -21,7 +21,7 @@ let isRandom = false;
 let updateTime;
 
 const music_list = [{
-        image: './images/Screenshot 2025-08-20 195413.png',
+        image: './images/images (3).jpg',
         name: 'Intentions',
         artist: 'Justin Bieber',
         music: './song/Justin-Bieber-Intentions-(Ft-Quavo)-320.mp3'
@@ -39,7 +39,7 @@ const music_list = [{
         music: './song/Dua-Lipa-Bang-Bang-320.mp3',
     },
     {
-        image: './images/Teddy Afro.png',
+        image: './images/images (4).jpg',
         name: 'መማፀኔ',
         artist: 'Teddy Afro',
         music: './song/05_መማፀኔ_Theodros_Kassahun_–_ETHIOPIA.mp3',
